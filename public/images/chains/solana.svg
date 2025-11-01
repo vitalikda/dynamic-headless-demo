@@ -1,0 +1,23 @@
+<svg id="solana" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g clip-path="url(#solana-a)">
+    <path d="M8 16c4.433 0 8-3.567 8-8s-3.567-8-8-8a7.98 7.98 0 0 0-8 8c0 4.433 3.567 8 8 8Z" fill="#000" />
+    <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M4.936 10.246a.314.314 0 0 1 .106-.078.314.314 0 0 1 .128-.029h7.33c.031 0 .062.01.087.028a.166.166 0 0 1 .03.247l-1.554 1.757a.313.313 0 0 1-.106.077.312.312 0 0 1-.128.03H3.494a.152.152 0 0 1-.086-.028.166.166 0 0 1-.03-.247l1.558-1.757Zm7.688-1.457a.167.167 0 0 1 .029.175.16.16 0 0 1-.146.1l-7.333.006a.319.319 0 0 1-.233-.107L3.375 7.21a.166.166 0 0 1-.028-.175.16.16 0 0 1 .145-.1l7.333-.005a.32.32 0 0 1 .234.107l1.565 1.75Zm-7.688-4.96a.315.315 0 0 1 .106-.077.315.315 0 0 1 .128-.03l7.335.007c.03 0 .061.01.086.027a.166.166 0 0 1 .03.247l-1.558 1.751a.314.314 0 0 1-.106.078.315.315 0 0 1-.128.03H3.494a.152.152 0 0 1-.086-.028.166.166 0 0 1-.03-.247l1.558-1.758Z"
+      fill="url(#solana-b)" />
+  </g>
+  <defs>
+    <linearGradient id="solana-b" x1="3.615" y1="12.466" x2="12.543" y2="3.702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9945FF" />
+      <stop offset=".14" stop-color="#8A53F4" />
+      <stop offset=".42" stop-color="#6377D6" />
+      <stop offset=".79" stop-color="#24B0A7" />
+      <stop offset=".99" stop-color="#00D18C" />
+      <stop offset="1" stop-color="#00D18C" />
+    </linearGradient>
+    <clipPath id="solana-a">
+      <path fill="#fff" d="M0 0h16v16H0z" />
+    </clipPath>
+  </defs>
+</svg>
+
+

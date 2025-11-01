@@ -1,0 +1,24 @@
+<svg id="ethereum" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <g clip-path="url(#aqa)">
+    <g clip-path="url(#aqb)">
+      <path d="M32 64c17.673 0 32-14.327 32-32C64 14.327 49.673 0 32 0 14.327 0 0 14.327 0 32c0 17.673 14.327 32 32 32Z"
+        fill="#6279F8" />
+      <path d="M32.996 8v17.74l14.994 6.7L32.996 8Z" fill="#C8D0FF" />
+      <path d="M32.996 8 18 32.44l14.996-6.7V8Z" fill="#fff" />
+      <path d="M32.996 43.936V55.99L48 35.232l-15.004 8.704Z" fill="#C6CFFF" />
+      <path d="M32.996 55.99V43.934L18 35.232 32.996 55.99Z" fill="#fff" />
+      <path d="M32.996 41.146 47.99 32.44l-14.994-6.696v15.402Z" fill="#8296F8" />
+      <path d="m18 32.44 14.996 8.706V25.744L18 32.44Z" fill="#C6CFFF" />
+    </g>
+  </g>
+  <defs>
+    <clipPath id="aqa">
+      <path fill="#fff" d="M0 0h64v64H0z" />
+    </clipPath>
+    <clipPath id="aqb">
+      <path fill="#fff" d="M0 0h64v64H0z" />
+    </clipPath>
+  </defs>
+</svg>
+
+
